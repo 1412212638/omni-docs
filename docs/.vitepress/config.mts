@@ -153,14 +153,7 @@ export default defineConfig({
                   {
                     text: 'OpenAI',
                     items: [
-                      { text: 'GPT Image 1 Mini 生成', link: '/api/image/gpt-image-1-mini' },
-                      { text: 'GPT Image 1 Mini 编辑', link: '/api/image/gpt-image-1-mini-edit' },
-                      { text: 'GPT Image 1.5 生成', link: '/api/image/gpt-image-1-5' },
-                      { text: 'GPT Image 1.5 编辑', link: '/api/image/gpt-image-1-5-edit' },
-                      { text: 'GPT Image 1 生成', link: '/api/image/gpt-image-1' },
-                      { text: 'GPT Image 1 编辑', link: '/api/image/gpt-image-1-edit' },
-                      { text: 'GPT Image 2 生成', link: '/api/image/gpt-image-2' },
-                      { text: 'GPT Image 2 编辑', link: '/api/image/gpt-image-2-edit' },
+                      { text: 'GPT Image 2.6 Flare Generation', link: '/api/image/gpt-image-2-6-flare' },
                       { text: 'GPT Image 2.5 Flare 生成', link: '/api/image/gpt-image-2-5-flare' },
                       { text: 'GPT Image 2.5 Flare 编辑', link: '/api/image/gpt-image-2-5-flare-edit' },
                       { text: 'GPT Image 2.5 Sunburst 生成', link: '/api/image/gpt-image-2-5-sunburst' },
@@ -172,8 +165,17 @@ export default defineConfig({
                     items: [
                       { text: 'Gemini 2.5 Flash Image', link: '/api/image/gemini-2-5-flash-image' },
                       { text: 'Gemini 3 Pro Image', link: '/api/image/gemini-3-pro-image' },
+                      { text: 'Gemini Nano Banana 3', link: '/api/image/gemini-nano-banana-3' },
                       { text: 'Gemini 3.1 Flash Image', link: '/api/image/gemini-3-1-flash-image' }
                     ]
+                  },
+                  {
+                    text: 'Qwen',
+                    items: [{ text: 'Qwen Image 3.0', link: '/api/image/qwen-image-3' }]
+                  },
+                  {
+                    text: 'Seedream',
+                    items: [{ text: 'Seedream 5.0 Pro', link: '/api/image/seedream-5-pro' }]
                   },
                   {
                     text: 'X.AI',
@@ -184,8 +186,19 @@ export default defineConfig({
                   }
                 ]
               },
-              { text: 'Video Generation', items: [{ text: 'Omni-Video API', link: '/api/omni-video' }] },
-              { text: 'Audio Generation', items: [] },
+              { text: 'Video Generation', items: [
+                { text: 'Omni-Video API', link: '/api/omni-video' },
+                { text: 'Seedance Native API', link: '/api/video/seedance-native' },
+                { text: 'MiniMax Native API', link: '/api/video/minimax-native' },
+                { text: 'Google Gemini Omni', link: '/api/video/google-gemini-omni' },
+                { text: 'Agent Video API', link: '/api/video/agent' }
+              ] },
+              { text: 'Audio Generation', items: [{ text: 'Doubao SeedAudio 1.5', link: '/api/audio/doubao-seed-audio' }] },
+              { text: 'Music Generation', items: [
+                { text: 'MiniMax Music 2.0', link: '/api/music/minimax' },
+                { text: 'Suno', link: '/api/music/suno' }
+              ] },
+              { text: 'Speech Synthesis', items: [{ text: 'MiniMax Native API', link: '/api/speech/minimax' }] },
               {
                 text: 'Structured Decisions',
                 items: [{ text: 'SystemOne', link: '/api/llm/systemone' }]
@@ -334,14 +347,7 @@ export default defineConfig({
                   {
                     text: 'OpenAI',
                     items: [
-                      { text: 'GPT Image 1 Mini 生成', link: '/zh/api/image/gpt-image-1-mini' },
-                      { text: 'GPT Image 1 Mini 编辑', link: '/zh/api/image/gpt-image-1-mini-edit' },
-                      { text: 'GPT Image 1.5 生成', link: '/zh/api/image/gpt-image-1-5' },
-                      { text: 'GPT Image 1.5 编辑', link: '/zh/api/image/gpt-image-1-5-edit' },
-                      { text: 'GPT Image 1 生成', link: '/zh/api/image/gpt-image-1' },
-                      { text: 'GPT Image 1 编辑', link: '/zh/api/image/gpt-image-1-edit' },
-                      { text: 'GPT Image 2 生成', link: '/zh/api/image/gpt-image-2' },
-                      { text: 'GPT Image 2 编辑', link: '/zh/api/image/gpt-image-2-edit' },
+                      { text: 'GPT Image 2.6 Flare 生成', link: '/zh/api/image/gpt-image-2-6-flare' },
                       { text: 'GPT Image 2.5 Flare 生成', link: '/zh/api/image/gpt-image-2-5-flare' },
                       { text: 'GPT Image 2.5 Flare 编辑', link: '/zh/api/image/gpt-image-2-5-flare-edit' },
                       { text: 'GPT Image 2.5 Sunburst 生成', link: '/zh/api/image/gpt-image-2-5-sunburst' },
@@ -353,8 +359,17 @@ export default defineConfig({
                     items: [
                       { text: 'Gemini 2.5 Flash Image', link: '/zh/api/image/gemini-2-5-flash-image' },
                       { text: 'Gemini 3 Pro Image', link: '/zh/api/image/gemini-3-pro-image' },
+                      { text: 'Gemini Nano Banana 3', link: '/zh/api/image/gemini-nano-banana-3' },
                       { text: 'Gemini 3.1 Flash Image', link: '/zh/api/image/gemini-3-1-flash-image' }
                     ]
+                  },
+                  {
+                    text: 'Qwen',
+                    items: [{ text: 'Qwen Image 3.0', link: '/zh/api/image/qwen-image-3' }]
+                  },
+                  {
+                    text: 'Seedream',
+                    items: [{ text: 'Seedream 5.0 Pro', link: '/zh/api/image/seedream-5-pro' }]
                   },
                   {
                     text: 'X.AI',
@@ -365,8 +380,19 @@ export default defineConfig({
                   }
                 ]
               },
-              { text: '视频生成', items: [{ text: 'Omni-Video API', link: '/zh/api/omni-video' }] },
-              { text: '音频生成', items: [] },
+              { text: '视频生成', items: [
+                { text: 'Omni-Video API', link: '/zh/api/omni-video' },
+                { text: 'Seedance 官方原生格式', link: '/zh/api/video/seedance-native' },
+                { text: 'MiniMax 官方原生格式', link: '/zh/api/video/minimax-native' },
+                { text: 'Google Gemini Omni', link: '/zh/api/video/google-gemini-omni' },
+                { text: 'Agent 视频 API', link: '/zh/api/video/agent' }
+              ] },
+              { text: '音频生成', items: [{ text: 'Doubao SeedAudio 1.5', link: '/zh/api/audio/doubao-seed-audio' }] },
+              { text: '音乐生成', items: [
+                { text: 'MiniMax Music 2.0', link: '/zh/api/music/minimax' },
+                { text: 'Suno', link: '/zh/api/music/suno' }
+              ] },
+              { text: '语音合成', items: [{ text: 'MiniMax 官方原生格式', link: '/zh/api/speech/minimax' }] },
               {
                 text: '结构化决策',
                 items: [{ text: 'SystemOne', link: '/zh/api/llm/systemone' }]

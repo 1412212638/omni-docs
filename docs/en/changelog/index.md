@@ -2,6 +2,13 @@
 
 This page tracks notable updates to OmniRouters Docs so that team members and external users can quickly understand structural, legal, and documentation changes.
 
+## 2026-12-11
+
+- Added bilingual API references for MiniMax Music, Suno, Qwen Image, Seedream, MiniMax speech synthesis, and Doubao SeedAudio.
+- Added bilingual native video API references for Seedance, MiniMax, Google Gemini Omni, and Agent.
+- Added the [Gemini Nano Banana 3 image generation reference](../api/image/gemini-nano-banana-3).
+- Added the [GPT Image 2.6 Flare generation reference](../api/image/gpt-image-2-6-flare) and removed the generation and edit references for GPT Image 1 Mini, 1.5, 1, and 2.
+
 ## 2026-10-14
 
 ### AI Apps

@@ -2,6 +2,13 @@
 
 本页用于记录 OmniRouters Docs 的重要更新，便于团队和外部用户了解文档结构、法律材料和产品信息的变化。
 
+## 2026-12-11
+
+- 新增 MiniMax Music、Suno、Qwen Image、Seedream、MiniMax 语音合成及 Doubao SeedAudio 的中英文 API 参考。
+- 新增 Seedance、MiniMax、Google Gemini Omni 与 Agent 官方原生视频 API 中英文参考页。
+- 新增 [Gemini Nano Banana 3 图片生成参考](../api/image/gemini-nano-banana-3)。
+- 新增 [GPT Image 2.6 Flare 生成参考](../api/image/gpt-image-2-6-flare)，移除 GPT Image 1 Mini、1.5、1 和 2 的生成及编辑文档。
+
 ## 2026-10-14
 
 ### AI 应用
