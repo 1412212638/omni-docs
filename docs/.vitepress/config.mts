@@ -149,7 +149,6 @@ export default defineConfig({
               {
                 text: 'Image Generation',
                 items: [
-                  { text: 'Omni-Image API', link: '/api/omni-image' },
                   {
                     text: 'OpenAI',
                     items: [
@@ -187,7 +186,6 @@ export default defineConfig({
                 ]
               },
               { text: 'Video Generation', items: [
-                { text: 'Omni-Video API', link: '/api/omni-video' },
                 { text: 'Seedance Native API', link: '/api/video/seedance-native' },
                 { text: 'MiniMax Native API', link: '/api/video/minimax-native' },
                 { text: 'Google Gemini Omni', link: '/api/video/google-gemini-omni' },
@@ -343,7 +341,6 @@ export default defineConfig({
               {
                 text: '图片生成',
                 items: [
-                  { text: 'Omni-Image API', link: '/zh/api/omni-image' },
                   {
                     text: 'OpenAI',
                     items: [
@@ -381,7 +378,6 @@ export default defineConfig({
                 ]
               },
               { text: '视频生成', items: [
-                { text: 'Omni-Video API', link: '/zh/api/omni-video' },
                 { text: 'Seedance 官方原生格式', link: '/zh/api/video/seedance-native' },
                 { text: 'MiniMax 官方原生格式', link: '/zh/api/video/minimax-native' },
                 { text: 'Google Gemini Omni', link: '/zh/api/video/google-gemini-omni' },

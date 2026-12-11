@@ -54,7 +54,7 @@ Common fields:
 
 ### Edit an image
 
-Use the same `POST /v1/images/generations` route with the image-edit fields supported by the selected model. The exact input-image field shape may vary by model; use [Omni-Image API](/api/omni-image) for the platform's current reference-image examples.
+Use the same `POST /v1/images/generations` route with the image-edit fields supported by the selected model. The exact input-image field shape may vary by model; see the dedicated API reference for the selected model.
 
 ### Response body
 
@@ -168,6 +168,6 @@ Supported model values include `grok-imagine-image` and `grok-imagine-image-qual
 
 ## Related links
 
-- [Omni-Image API](/api/omni-image)
+- See the “Image Generation” section in the sidebar for model-specific references.
 - [Model API Manual](/api/)
 - [Full Apifox reference](https://omnirouters.apifox.cn/)

@@ -54,7 +54,7 @@ curl https://omnirouters.com/v1/images/generations \
 
 ### 图片编辑
 
-使用相同的 `POST /v1/images/generations` 路由，并传入所选模型支持的图片编辑字段。不同模型的输入图片字段可能不同，平台当前的参考图示例请查看 [Omni-Image API](/zh/api/omni-image)。
+使用相同的 `POST /v1/images/generations` 路由，并传入所选模型支持的图片编辑字段。不同模型的输入图片字段可能不同，请查看对应模型的独立 API 参考。
 
 ### 返回参数
 
@@ -168,6 +168,6 @@ curl https://omnirouters.com/v1/images/generations \
 
 ## 相关链接
 
-- [Omni-Image API](/zh/api/omni-image)
+- 各模型独立参考页见左侧导航“图片生成”。
 - [模型 API 手册](/zh/api/)
 - [完整 Apifox 参考](https://omnirouters.apifox.cn/)

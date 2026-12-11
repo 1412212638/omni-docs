@@ -4,6 +4,8 @@
 
 ## 2026-12-11
 
+- 移除 Omni-Image API 与 Omni-Video API 总览页及导航入口，改由图片模型独立页面和视频原生格式页面承载参考内容。
+- 完善 MiniMax Music、Suno、Qwen Image、Seedream、MiniMax 语音合成及 Doubao SeedAudio 参考页，补充请求参数字段、类型、约束和响应字段说明。
 - 新增 MiniMax Music、Suno、Qwen Image、Seedream、MiniMax 语音合成及 Doubao SeedAudio 的中英文 API 参考。
 - 新增 Seedance、MiniMax、Google Gemini Omni 与 Agent 官方原生视频 API 中英文参考页。
 - 新增 [Gemini Nano Banana 3 图片生成参考](../api/image/gemini-nano-banana-3)。

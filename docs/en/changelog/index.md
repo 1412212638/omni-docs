@@ -4,6 +4,8 @@ This page tracks notable updates to OmniRouters Docs so that team members and ex
 
 ## 2026-12-11
 
+- Removed the Omni-Image API and Omni-Video API overview pages and navigation entries; use the dedicated image-model and native video-format references instead.
+- Expanded the MiniMax Music, Suno, Qwen Image, Seedream, MiniMax speech, and Doubao SeedAudio references with request field types, constraints, and response-field documentation.
 - Added bilingual API references for MiniMax Music, Suno, Qwen Image, Seedream, MiniMax speech synthesis, and Doubao SeedAudio.
 - Added bilingual native video API references for Seedance, MiniMax, Google Gemini Omni, and Agent.
 - Added the [Gemini Nano Banana 3 image generation reference](../api/image/gemini-nano-banana-3).

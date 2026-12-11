@@ -22,9 +22,22 @@ title: MiniMax Music 2.0
 }
 ```
 
-## Request notes
+## Request body parameters
 
-MiniMax Music 2.0 uses a Chat Completions-style request. Provide the prompt in `messages`; optional lyrics can be supplied in `metadata.lyrics`.
+The Apifox reference currently provides an example but no complete JSON Schema. The table separates fields confirmed by the example from undefined details.
+
+| Field | Type | Required | Description |
+| --- | --- | --- | --- |
+| `model` | string | Shown in example | Example: `minimaxmusic-2.0`. |
+| `messages` | array | Shown in example | Chat Completions-style message array. |
+| `messages[].role` | string | Shown in example | Example uses `user`. |
+| `messages[].content` | string | Shown in example | Music-generation prompt. |
+| `metadata` | object | Optional | Used for lyrics in the example. |
+| `metadata.lyrics` | string | Optional | Lyrics text. |
+
+## Response parameters
+
+Apifox defines only HTTP `200` with an empty JSON schema and lists no response fields. Refer to the live response; this page does not infer undocumented fields.
 
 ## Response
 

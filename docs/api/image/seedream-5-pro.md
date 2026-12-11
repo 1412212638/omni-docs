@@ -26,9 +26,23 @@ title: Seedream 5.0 Pro
 }
 ```
 
-## 请求说明
+## 请求体参数
 
-示例除必需的模型和提示词外，还使用 `size`、`n`、`response_format`、`watermark` 和 `output_format`。
+Apifox 当前为该接口提供请求示例，但未声明字段 Schema；字段必填性与有效范围未在该文档定义。
+
+| 字段 | 类型 | 示例值/说明 |
+| --- | --- | --- |
+| `model` | string | `doubao-seedream-5.0-pro`。 |
+| `prompt` | string | 图像生成提示词。 |
+| `size` | string | 示例值 `2K`。 |
+| `n` | integer | 生成数量，示例值 `1`。 |
+| `response_format` | string | 示例值 `url`。 |
+| `watermark` | boolean | 是否添加水印，示例为 `false`。 |
+| `output_format` | string | 输出格式，示例值 `png`。 |
+
+## 返回参数
+
+Apifox 仅提供 HTTP `200` 空 JSON Schema，未列出响应字段。
 
 ## 返回参数
 

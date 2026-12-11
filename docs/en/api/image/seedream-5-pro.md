@@ -26,9 +26,23 @@ title: Seedream 5.0 Pro
 }
 ```
 
-## Request notes
+## Request body parameters
 
-The example uses `size`, `n`, `response_format`, `watermark`, and `output_format` alongside the required model and prompt.
+Apifox provides a request example but no field schema; requiredness and valid ranges are not specified there.
+
+| Field | Type | Example / description |
+| --- | --- | --- |
+| `model` | string | `doubao-seedream-5.0-pro`. |
+| `prompt` | string | Image-generation prompt. |
+| `size` | string | Example: `2K`. |
+| `n` | integer | Number of images; example: `1`. |
+| `response_format` | string | Example: `url`. |
+| `watermark` | boolean | Whether to add a watermark; example is `false`. |
+| `output_format` | string | Output format; example: `png`. |
+
+## Response parameters
+
+Apifox defines only an empty JSON schema for HTTP `200`; response fields are not listed.
 
 ## Response
 

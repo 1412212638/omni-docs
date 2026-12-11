@@ -24,9 +24,22 @@ title: Qwen Image 3.0
 }
 ```
 
-## Request notes
+## Request body parameters
 
-The reference example supports `prompt`, optional reference `images`, `size`, `prompt_extend`, and `watermark`.
+Apifox provides an example but does not declare a request-field schema. The following describes example fields and is not a complete set of constraints.
+
+| Field | Type | Required | Example / description |
+| --- | --- | --- | --- |
+| `model` | string | Shown in example | `qwen-image-3.0`. |
+| `prompt` | string | Shown in example | Text instruction for image generation or editing. |
+| `images` | string[] | Optional | Reference image URL array; used for editing in the example. |
+| `size` | string | Optional | Example: `1328x1328`. |
+| `prompt_extend` | boolean | Optional | Whether to expand the prompt; example is `true`. |
+| `watermark` | boolean | Optional | Whether to add a watermark; example is `false`. |
+
+## Response parameters
+
+Apifox defines only an empty JSON schema for HTTP `200`; response fields are not listed.
 
 ## Response
 

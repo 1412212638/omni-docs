@@ -25,15 +25,11 @@ OmniRouters supports OpenAI-compatible requests across all enabled models. If yo
 
 ## Image Generation
 
-- [Omni-Image API](/api/omni-image)
 - [Image Generation Protocols](/api/image-generation-protocols)
 
 ## Video Generation
 
-If you are integrating text-to-video, image-to-video, image generation, or reference-image workflows, start with these pages:
-
-- [Omni-Video API](/api/omni-video): compatible video creation routes, minimal text-to-video/image-to-video examples, and top-level request fields.
-- [Omni-Image API](/api/omni-image): standard image generation, minimal reference-to-image examples, and top-level request fields.
+Choose the native video reference for [Seedance](/api/video/seedance-native), [MiniMax](/api/video/minimax-native), [Google Gemini Omni](/api/video/google-gemini-omni), or [Agent](/api/video/agent). For image generation, use the model-specific references and [image generation protocol guide](/api/image-generation-protocols).
 
 ## Audio Generation
 
@@ -64,7 +60,7 @@ Open the full API reference when you need endpoint parameters, request examples,
 2. Complete your first request with [Quick Start](/guide/quick-start).
 3. Review the [Usage Guide](/guide/usage).
 4. Read the [LLM Text Generation](/api/llm/) section if your use case is chat or text generation.
-5. Read [Omni-Video API](/api/omni-video) or [Omni-Image API](/api/omni-image) if your use case is video or image generation.
+5. Select the relevant [native video reference](/api/video/seedance-native) or [image generation model reference](/api/image-generation-protocols).
 6. Open the [Apifox API Reference](https://omnirouters.apifox.cn/) for endpoint-level details.
 
 ## Common Capability Areas

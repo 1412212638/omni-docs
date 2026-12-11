@@ -50,5 +50,5 @@ Gemini image responses are returned in `candidates[].content.parts[].inlineData`
 
 ## Notes
 
-Model-specific validation and output availability depend on the selected model and current OmniRouters routing configuration. For shared routing guidance, see [Omni-Image API](/api/omni-image).
+Model-specific validation and output availability depend on the selected model and current OmniRouters routing configuration. See the image generation protocol guide for shared routing guidance.
 

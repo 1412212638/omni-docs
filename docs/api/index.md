@@ -25,15 +25,11 @@ OmniRouters 支持使用 OpenAI 兼容协议调用账号中已启用的所有模
 
 ## 图片生成
 
-- [Omni-Image API](/zh/api/omni-image)
 - [图片生成协议](/zh/api/image-generation-protocols)
 
 ## 视频生成
 
-如果你的场景是文生视频、图生视频、生图或参考图生图，可以先看这两页：
-
-- [Omni-Video API](/zh/api/omni-video)：视频创建兼容路由、文生视频/图生视频最小可用示例、顶层请求参数。
-- [Omni-Image API](/zh/api/omni-image)：标准图片生成、参考图生图最小可用示例、顶层请求参数。
+视频请求格式按上游协议分别查看 [Seedance](/zh/api/video/seedance-native)、[MiniMax](/zh/api/video/minimax-native)、[Google Gemini Omni](/zh/api/video/google-gemini-omni) 和 [Agent](/zh/api/video/agent) 页面。图片生成请查看各模型独立参考页及[图片生成协议](/zh/api/image-generation-protocols)。
 
 ## 音频生成
 
@@ -64,7 +60,7 @@ OmniRouters 支持使用 OpenAI 兼容协议调用账号中已启用的所有模
 2. 通过 [快速开始](/zh/guide/quick-start) 完成第一条请求。
 3. 阅读 [使用文档](/zh/guide/usage) 了解通用接入规则。
 4. 如果是 LLM 对话或文本生成场景，阅读 [LLM 文本生成](/zh/api/llm/)。
-5. 如果是视频或图片生成场景，阅读 [Omni-Video API](/zh/api/omni-video) 或 [Omni-Image API](/zh/api/omni-image)。
+5. 根据模型选择对应的[视频原生格式参考](/zh/api/video/seedance-native)或[图片生成模型参考](/zh/api/image-generation-protocols)。
 6. 最后打开 [Apifox API 参考](https://omnirouters.apifox.cn/) 查看字段级细节。
 
 ## 常见能力范围
